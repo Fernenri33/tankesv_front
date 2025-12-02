@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Robittrial';
+  src: url('/fonts/robittrial-bold.otf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* @layer theme {
+  :root {
+    --color-primary: #0e3af6;
+    --color-primary-light: #d7d9fe;
+    --color-primary-dark: #0a2fcd;
+
+    --color-element: var(--color-primary-light);
+
+    --color-background: #eff0ff;
+    --color-font: #222125;
+
+    --font-sans: 'Montserrat', sans-serif;
+    --font-serif: 'Robittrial', serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #222125;
+      --color-font: #eff0ff;
+      --color-primary: #6d78fd;
+
+      --color-element: #343238;
+    }
+  }
+} */
+
+/* @layer theme {
+  :root {
+    --color-primary: #e62d2d;
+    --color-primary-light: #f1f1f1;
+    --color-primary-dark: #9d1b1b;
+
+    --color-element: var(--color-primary-light);
+
+    --color-background: #ffffff;
+    --color-font: #222125;
+
+    --font-sans: 'Montserrat', sans-serif;
+    --font-serif: 'Robittrial', serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #222125;
+      --color-font: #eff0ff;
+      --color-primary: #e62d2d;
+
+      --color-element: #343238;
+    }
+  }
+} */
+
+@layer theme {
+  :root {
+    --color-primary: #7440d9;
+    --color-primary-light: #c4b7f2;
+    --color-primary-dark: #6030b9;
+
+    --color-element: var(--color-primary-light);
+
+    --color-background: #ffffff;
+    --color-font: #222125;
+
+    --font-sans: 'Montserrat', sans-serif;
+    --font-serif: 'Robittrial', serif;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --color-background: #222125;
+      --color-font: #eff0ff;
+      --color-primary: #987be8;
+
+      --color-element: #343238;
+    }
+  }
+}
+
+
+@layer components {
+  .general-font-style {
+    @apply font-sans text-(--color-font);
+  }
+  .font-style-blue {
+    @apply font-serif text-(--color-primary);
+  }
+  .general-bg-style {
+    @apply bg-(--color-background);
+  }
+  .secondary-bg-style {
+    @apply bg-(--color-primary);
+  }
+  .dashboard-element-style {
+    @apply rounded-2xl bg-(--color-element) backdrop-blur-md p-5
+  }
+  .dashboard-table-style {
+    @apply lg:col-span-2 bg-(--color-element) rounded-2xl backdrop-blur-md
+  }
+}

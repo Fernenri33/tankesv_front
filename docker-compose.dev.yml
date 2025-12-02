@@ -1,0 +1,25 @@
+services:
+  ecommerce:
+    build:
+      context: ./tankesv_ecommerce
+      dockerfile: Dockerfile
+    container_name: tankesv_ecommerce_dev
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./tankesv_ecommerce:/app
+      - /app/node_modules
+    command: sh -c "npm install && npm run dev -- --host"
+
+  admin:
+    build:
+      context: ./tankesv_admin
+      dockerfile: Dockerfile
+    container_name: tankesv_admin_dev
+    ports:
+      - "5174:5173"
+    volumes:
+      - ./tankesv_admin:/app
+      - /app/node_modules
+    command: sh -c "npm install && npm run dev -- --host"
+
